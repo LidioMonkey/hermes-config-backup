@@ -1,0 +1,9 @@
+root@iZ2zeclyrrcezgprwactubZ:~# stop gateway
+Command 'stop' not found, but there are 21 similar ones.
+root@iZ2zeclyrrcezgprwactubZ:~# hermes stop gateway
+usage: hermes [-h] [--version] [--resume SESSION] [--continue [SESSION_NAME]] [--worktree] [--skills SKILLS]
+              [--yolo] [--pass-session-id]
+              {chat,model,gateway,setup,whatsapp,login,logout,auth,status,cron,webhook,doctor,dump,debug,backup,import,config,pairing,skills,plugins,memory,tools,mcp,sessions,insights,claw,version,update,uninstall,acp,profile,completion,dashboard,logs}
+              ...
+hermes: error: argument command: invalid choice: 'stop' (choose from 'chat', 'model', 'gateway', 'setup', 'whatsapp', 'login', 'logout', 'auth', 'status', 'cron', 'webhook', 'doctor', 'dump', 'debug', 'backup', 'import', 'config', 'pairing', 'skills', 'plugins', 'memory', 'tools', 'mcp', 'sessions', 'insights', 'claw', 'version', 'update', 'uninstall', 'acp', 'profile', 'completion', 'dashboard', 'logs')
+root@iZ2zeclyrrcezgprwactubZ:~#

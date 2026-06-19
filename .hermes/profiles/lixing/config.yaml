@@ -1,0 +1,6 @@
+model:
+  default: deepseek-v4-flash-260425
+  provider: openai
+  base_url: https://ark.cn-beijing.volces.com/api/v3
+  api_key: "REDACTED"
+  api_mode: openai

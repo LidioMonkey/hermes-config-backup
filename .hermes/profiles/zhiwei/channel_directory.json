@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-06-19T01:36:23.932990",
+  "platforms": {
+    "telegram": [],
+    "discord": [],
+    "whatsapp": [],
+    "slack": [],
+    "signal": [],
+    "mattermost": [],
+    "matrix": [],
+    "homeassistant": [],
+    "email": [],
+    "sms": [],
+    "dingtalk": [],
+    "feishu": [],
+    "wecom": [],
+    "wecom_callback": [],
+    "weixin": [
+      {
+        "id": "o9cq80_5XfeeQ15GAG8XXCRAvlHg@im.wechat",
+        "name": "o9cq80_5XfeeQ15GAG8XXCRAvlHg@im.wechat",
+        "type": "dm",
+        "thread_id": null
+      }
+    ],
+    "bluebubbles": [],
+    "qqbot": []
+  }
+}

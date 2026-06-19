@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-06-19T20:38:31.693827",
+  "platforms": {
+    "telegram": [],
+    "discord": [],
+    "whatsapp": [],
+    "slack": [],
+    "signal": [],
+    "mattermost": [],
+    "matrix": [],
+    "homeassistant": [],
+    "email": [],
+    "sms": [],
+    "dingtalk": [],
+    "feishu": [
+      {
+        "id": "oc_ed000c665aaf3c36e000329955ef6496",
+        "name": "oc_ed000c665aaf3c36e000329955ef6496",
+        "type": "dm",
+        "thread_id": null
+      }
+    ],
+    "wecom": [],
+    "wecom_callback": [],
+    "weixin": [
+      {
+        "id": "o9cq80_5XfeeQ15GAG8XXCRAvlHg@im.wechat",
+        "name": "o9cq80_5XfeeQ15GAG8XXCRAvlHg@im.wechat",
+        "type": "dm",
+        "thread_id": null
+      }
+    ],
+    "bluebubbles": [],
+    "qqbot": []
+  }
+}

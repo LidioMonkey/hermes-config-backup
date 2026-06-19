@@ -1,0 +1,394 @@
+_config_version: 18
+agent:
+  gateway_notify_interval: 600
+  gateway_timeout: 1800
+  gateway_timeout_warning: 900
+  max_turns: 90
+  restart_drain_timeout: 60
+  service_tier: ''
+  tool_use_enforcement: auto
+approvals:
+  mode: manual
+  timeout: 60
+auxiliary:
+  approval:
+    api_key: "REDACTED"
+    base_url: https://deepkey.top/v1
+    model: gpt-5.4-mini
+    provider: deepkey
+    timeout: 30
+  compression:
+    api_key: "REDACTED"
+    base_url: https://deepkey.top/v1
+    model: claude-haiku-4-5-20251001
+    provider: deepkey
+    timeout: 120
+  flush_memories:
+    api_key: "REDACTED"
+    base_url: https://deepkey.top/v1
+    model: claude-haiku-4-5-20251001
+    provider: deepkey
+    timeout: 30
+  mcp:
+    api_key: "REDACTED"
+    base_url: https://deepkey.top/v1
+    model: gpt-5.4
+    provider: deepkey
+    timeout: 30
+  session_search:
+    api_key: "REDACTED"
+    base_url: https://deepkey.top/v1
+    model: gpt-5.4-mini
+    provider: deepkey
+    timeout: 30
+  skills_hub:
+    api_key: "REDACTED"
+    base_url: https://deepkey.top/v1
+    model: claude-sonnet-4-6
+    provider: deepkey
+    timeout: 30
+  vision:
+    api_key: "REDACTED"
+    base_url: https://deepkey.top/v1
+    download_timeout: 30
+    model: gpt-5.5
+    provider: deepkey
+    timeout: 120
+  web_extract:
+    api_key: "REDACTED"
+    base_url: https://api.deepseek.com
+    model: deepseek-v4-pro
+    provider: deepseek
+    timeout: 360
+bedrock:
+  discovery:
+    enabled: true
+    provider_filter: []
+    refresh_interval: 3600
+  guardrail:
+    guardrail_identifier: ''
+    guardrail_version: ''
+    stream_processing_mode: async
+    trace: disabled
+  region: ''
+browser:
+  allow_private_urls: false
+  camofox:
+    managed_persistence: false
+  command_timeout: 30
+  inactivity_timeout: 120
+  record_sessions: false
+checkpoints:
+  enabled: true
+  max_snapshots: 50
+command_allowlist:
+- overwrite system config
+- script execution via -e/-c flag
+compression:
+  enabled: true
+  protect_last_n: 20
+  target_ratio: 0.2
+  threshold: 0.5
+context:
+  engine: compressor
+credential_pool_strategies: {}
+cron:
+  wrap_response: true
+custom_providers:
+- api_mode: openai
+  base_url: https://deepkey.top/v1
+  key_env: DEEPKEY_API_KEY
+  key_prefix: sk-
+  models:
+  - context_length: 200000
+    id: claude-haiku-4-5-20251001
+    name: Claude Haiku 4.5
+  - context_length: 200000
+    id: claude-sonnet-4-6
+    name: Claude Sonnet 4.6
+  - context_length: 200000
+    id: claude-opus-4-6
+    name: Claude Opus 4.6
+  - context_length: 200000
+    id: claude-opus-4-6-thinking
+    name: Claude Opus 4.6 Thinking
+  - context_length: 200000
+    id: claude-opus-4-7
+    name: Claude Opus 4.7
+  - context_length: 200000
+    id: claude-opus-4-8
+    name: Claude Opus 4.8
+  - context_length: 1000000
+    id: gemini-3-flash
+    name: Gemini 3 Flash
+  - context_length: 1000000
+    id: gemini-3.1-pro-high
+    name: Gemini 3.1 Pro High
+  - context_length: 1000000
+    id: gemini-3.1-pro-low
+    name: Gemini 3.1 Pro Low
+  - context_length: 1000000
+    id: gemini-3.1-pro-preview
+    name: Gemini 3.1 Pro Preview
+  - context_length: 1000000
+    id: gemini-3.5-flash
+    name: Gemini 3.5 Flash
+  - context_length: 128000
+    id: codex-auto-review
+    name: Codex Auto Review
+  - context_length: 128000
+    id: gpt-5.3-codex-spark
+    name: GPT-5.3 Codex Spark
+  - context_length: 128000
+    id: gpt-5.4
+    name: GPT 5.4
+  - context_length: 128000
+    id: gpt-5.4-mini
+    name: GPT 5.4 Mini
+  - context_length: 128000
+    id: gpt-5.4-openai-compact
+    name: GPT-5.4 (OpenAI Compact)
+  - context_length: 128000
+    id: gpt-5.5
+    name: GPT 5.5
+  - context_length: 128000
+    id: gpt-5.5-openai-compact
+    name: GPT-5.5 (OpenAI Compact)
+  name: deepkey
+- base_url: https://api.deepseek.com
+  key_env: DEEPSEEK_API_KEY
+  models:
+  - context_length: 1000000
+    id: deepseek-v4-pro
+    name: DeepSeek V4 Pro
+  - context_length: 1000000
+    id: deepseek-v4-flash
+    name: DeepSeek V4 Flash
+  name: deepseek
+- api_mode: anthropic_messages
+  base_url: https://ark.cn-beijing.volces.com/api/coding
+  key_env: ARK_API_KEY
+  models:
+  - context_length: 256000
+    id: ark-code-latest
+    name: Ark Code Latest
+  - context_length: 1000000
+    id: deepseek-v4-pro-260425
+    name: DeepSeek V4 Pro
+  - context_length: 1000000
+    id: deepseek-v4-flash-260425
+    name: DeepSeek V4 Flash
+  - context_length: 1000000
+    id: deepseek-v3-2-251201
+    name: DeepSeek V3.2
+  - context_length: 1000000
+    id: deepseek-v3-250324
+    name: DeepSeek V3 (250324)
+  - context_length: 1000000
+    id: deepseek-v3-241226
+    name: DeepSeek V3 (241226)
+  - context_length: 128000
+    id: kimi-k2-250905
+    name: Kimi K2
+  - context_length: 128000
+    id: kimi-k2-250711
+    name: Kimi K2 (250711)
+  - context_length: 128000
+    id: kimi-k2-thinking-251104
+    name: Kimi K2 Thinking
+  - context_length: 128000
+    id: glm-4-7-251222
+    name: GLM-4-7B
+  - context_length: 128000
+    id: doubao-seed-2-0-pro-260215
+    name: 豆包 Seed 2.0 Pro
+  - context_length: 128000
+    id: doubao-seed-2-0-lite-260215
+    name: 豆包 Seed 2.0 Lite
+  - context_length: 128000
+    id: doubao-seed-2-0-lite-260428
+    name: 豆包 Seed 2.0 Lite (260428)
+  - context_length: 128000
+    id: doubao-seed-2-0-mini-260215
+    name: 豆包 Seed 2.0 Mini
+  - context_length: 128000
+    id: doubao-seed-2-0-mini-260428
+    name: 豆包 Seed 2.0 Mini (260428)
+  name: ark_agentplan
+dashboard:
+  theme: default
+delegation:
+  api_key: "REDACTED"
+  base_url: ''
+  max_iterations: 50
+  model: ''
+  provider: ''
+  reasoning_effort: ''
+discord:
+  allowed_channels: ''
+  auto_thread: true
+  channel_prompts: {}
+  free_response_channels: ''
+  reactions: true
+  require_mention: true
+display:
+  bell_on_complete: false
+  busy_input_mode: interrupt
+  compact: false
+  inline_diffs: true
+  interim_assistant_messages: true
+  personality: kawaii
+  platforms: {}
+  resume_display: full
+  show_cost: false
+  show_reasoning: false
+  skin: default
+  streaming: false
+  tool_preview_length: 0
+  tool_progress: all
+  tool_progress_command: false
+  tool_progress_overrides: {}
+fallback_providers: []
+file_read_max_chars: 100000
+honcho: {}
+human_delay:
+  max_ms: 2500
+  min_ms: 800
+  mode: 'off'
+logging:
+  backup_count: 3
+  level: INFO
+  max_size_mb: 5
+mattermost:
+  channel_prompts: {}
+mcp_servers:
+  fetch:
+    args: []
+    command: mcp-server-fetch
+    description: HTTP请求网页内容
+  github:
+    args:
+    - -y
+    - '@modelcontextprotocol/server-github'
+    command: npx
+    env:
+      GITHUB_PERSONAL_ACCESS_TOKEN: "REDACTED"
+    timeout: 120
+  memory:
+    args:
+    - -y
+    - '@modelcontextprotocol/server-memory'
+    command: npx
+    description: 知识图谱记忆
+  sequential-thinking:
+    args:
+    - -y
+    - '@modelcontextprotocol/server-sequential-thinking'
+    command: npx
+    description: 顺序思考工具
+memory:
+  memory_char_limit: 2200
+  memory_enabled: true
+  provider: ''
+  user_char_limit: 1375
+  user_profile_enabled: true
+model:
+  api_mode: openai
+  base_url: https://deepkey.top/v1
+  default: gpt-5.4
+  provider: deepkey
+network:
+  force_ipv4: false
+personalities: {}
+prefill_messages_file: ''
+privacy:
+  redact_pii: false
+providers: {}
+quick_commands: {}
+security:
+  redact_secrets: true
+  tirith_enabled: true
+  tirith_fail_open: true
+  tirith_path: tirith
+  tirith_timeout: 5
+  website_blocklist:
+    domains: []
+    enabled: false
+    shared_files: []
+session_reset:
+  at_hour: 4
+  idle_minutes: 1440
+  mode: both
+skills:
+  external_dirs: []
+slack:
+  channel_prompts: {}
+smart_model_routing:
+  cheap_model: {}
+  enabled: false
+  max_simple_chars: 160
+  max_simple_words: 28
+stt:
+  enabled: true
+  local:
+    language: ''
+    model: base
+  mistral:
+    model: voxtral-mini-latest
+  openai:
+    model: whisper-1
+  provider: local
+telegram:
+  channel_prompts: {}
+terminal:
+  backend: local
+  container_cpu: 1
+  container_disk: 51200
+  container_memory: 5120
+  container_persistent: true
+  cwd: .
+  daytona_image: nikolaik/python-nodejs:python3.11-nodejs20
+  docker_env: {}
+  docker_forward_env: []
+  docker_image: nikolaik/python-nodejs:python3.11-nodejs20
+  docker_mount_cwd_to_workspace: false
+  docker_volumes: []
+  env_passthrough: []
+  modal_image: nikolaik/python-nodejs:python3.11-nodejs20
+  modal_mode: auto
+  persistent_shell: true
+  singularity_image: docker://nikolaik/python-nodejs:python3.11-nodejs20
+  timeout: 180
+timezone: ''
+toolsets:
+- hermes-cli
+tts:
+  edge:
+    voice: en-US-AriaNeural
+  elevenlabs:
+    model_id: eleven_multilingual_v2
+    voice_id: pNInz6obpgDQGcFmaJgB
+  mistral:
+    model: voxtral-mini-tts-2603
+    voice_id: c69964a6-ab8b-4f8a-9465-ec0925096ec8
+  neutts:
+    device: cpu
+    model: neuphonic/neutts-air-q4-gguf
+    ref_audio: ''
+    ref_text: ''
+  openai:
+    model: gpt-4o-mini-tts
+    voice: alloy
+  provider: edge
+  xai:
+    bit_rate: 128000
+    language: en
+    sample_rate: 24000
+    voice_id: eve
+voice:
+  auto_tts: false
+  max_recording_seconds: 120
+  record_key: ctrl+b
+  silence_duration: 3.0
+  silence_threshold: 200
+whatsapp: {}

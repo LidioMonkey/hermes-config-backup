@@ -1,0 +1,20 @@
+model:
+  default: deepseek-v4-pro-260425
+  provider: openai
+  base_url: https://ark.cn-beijing.volces.com/api/v3
+  api_key: "REDACTED"
+  api_mode: openai
+
+auxiliary:
+  vision:
+    provider: openai
+    model: claude-sonnet-4-6
+    base_url: https://deepkey.top/v1
+    api_key: "REDACTED"
+    api_mode: openai
+  web_extract:
+    provider: openai
+    model: deepseek-chat
+    base_url: https://api.deepseek.com/v1
+    api_key: "REDACTED"
+    api_mode: openai

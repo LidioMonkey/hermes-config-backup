@@ -1,0 +1,1 @@
+{"pid": 71455, "kind": "hermes-gateway", "argv": ["/opt/hermes-agent/hermes_cli/main.py", "gateway", "run", "--replace"], "start_time": 5690413}

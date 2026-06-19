@@ -1,0 +1,1 @@
+Lidio的HCI用户名为 star，密码为 20050426.hyh

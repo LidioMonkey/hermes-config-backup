@@ -1,0 +1,1 @@
+export DEEPKEY_API_KEY="sk-ShzZTNZiFBSqj0kY5mo5rPONBTNn9poTVtujtmfIKLSNqS7d"

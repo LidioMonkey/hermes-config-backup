@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animal Island UI"
+  short_description: "Canonical animal-island-ui coding guide"
+  default_prompt: "Use $animal-island-ui to build or update a React UI with the animal-island-ui component library."

@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "installed": {
+    "drawio-skill": {
+      "source": "clawhub",
+      "identifier": "drawio-skill",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:2f57f24a011bc7e1",
+      "install_path": "drawio-skill",
+      "files": [
+        "agents/openai.yaml",
+        "README.md",
+        "skill-card.md",
+        "SKILL.md",
+        "_meta.json"
+      ],
+      "metadata": {},
+      "installed_at": "2026-06-17T16:26:08.748407+00:00",
+      "updated_at": "2026-06-17T16:26:08.748423+00:00"
+    },
+    "avoid-ai-writing": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/conorbronsdon/avoid-ai-writing/avoid-ai-writing",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:3d546d0dc53338ca",
+      "install_path": "avoid-ai-writing",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "installed_at": "2026-06-17T17:09:35.733603+00:00",
+      "updated_at": "2026-06-17T17:09:35.733618+00:00"
+    },
+    "analyzing-cyber-kill-chain": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/mukul975/anthropic-cybersecurity-skills/analyzing-cyber-kill-chain",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:e738257766f5f9fd",
+      "install_path": "analyzing-cyber-kill-chain",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "references/api-reference.md",
+        "scripts/agent.py"
+      ],
+      "metadata": {},
+      "installed_at": "2026-06-17T17:10:37.491904+00:00",
+      "updated_at": "2026-06-17T17:10:37.491920+00:00"
+    },
+    "hindsight-local": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/vectorize-io/hindsight/hindsight-local",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:a7cda72a99fe1097",
+      "install_path": "hindsight-local",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "installed_at": "2026-06-17T17:23:22.334218+00:00",
+      "updated_at": "2026-06-17T17:23:22.334233+00:00"
+    },
+    "executing-plans": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/obra/superpowers/executing-plans",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:b357c2a2e5bf24ad",
+      "install_path": "executing-plans",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {},
+      "installed_at": "2026-06-17T17:27:55.368715+00:00",
+      "updated_at": "2026-06-17T17:27:55.368729+00:00"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# 敏感配置文件
+.env
+.env.*
+auth.json
+*credentials*.txt
+*.pem
+*.key
+# 运行时数据
+state.db*
+response_store.db*
+models_dev_cache.json
+*.log
+*.audit
+hci-audit.log
+# 缓存
+__pycache__/
+*.pyc
+.Radicale.cache/
+cache/
+# git历史
+.git/

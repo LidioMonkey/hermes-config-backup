@@ -1,0 +1,1 @@
+{"pid": 71455, "kind": "hermes-gateway", "argv": ["/opt/hermes-agent/hermes_cli/main.py", "gateway", "run", "--replace"], "start_time": 5690413, "scope": "feishu-app-id", "identity_hash": "011cd84fdf226258", "metadata": {"platform": "feishu"}, "updated_at": "2026-06-18T10:32:18.969181+00:00"}

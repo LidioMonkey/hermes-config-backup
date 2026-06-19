@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "manifest": {
+    "ExamPass-Assistant/SKILL.md": [
+      1781684406884890810,
+      15998
+    ],
+    "analyzing-cyber-kill-chain/SKILL.md": [
+      1781716237409623218,
+      7309
+    ],
+    "animal-island-ui/SKILL.md": [
+      1781590338101281495,
+      3064
+    ],
+    "avoid-ai-writing/SKILL.md": [
+      1781716175575134218,
+      61313
+    ],
+    "devops/cron-delivery-troubleshooting/SKILL.md": [
+      1781618575843618954,
+      1989
+    ],
+    "devops/hermes-wechat-session-fix/SKILL.md": [
+      1781591996935790590,
+      2718
+    ],
+    "devops/webdav-sync-setup/SKILL.md": [
+      1781599739642924957,
+      3651
+    ],
+    "drawio-skill/SKILL.md": [
+      1781713568682222870,
+      5464
+    ],
+    "education/caldav-ops-radicale/SKILL.md": [
+      1781689210006081785,
+      11872
+    ],
+    "education/kaoyan-11408/SKILL.md": [
+      1781688416886179445,
+      4990
+    ],
+    "education/study-tracker-408/SKILL.md": [
+      1781689208894037054,
+      18905
+    ],
+    "executing-plans/SKILL.md": [
+      1781717275339402439,
+      2600
+    ],
+    "frontend-design/SKILL.md": [
+      1781590338105281655,
+      4440
+    ],
+    "hindsight-local/SKILL.md": [
+      1781717002300411944,
+      4489
+    ],
+    "pdf/SKILL.md": [
+      1781590338105281655,
+      2584
+    ],
+    "playwright/SKILL.md": [
+      1781590338105281655,
+      3918
+    ],
+    "storage-analyzer/SKILL.md": [
+      1781590338105281655,
+      11410
+    ]
+  },
+  "skills": [
+    {
+      "skill_name": "ExamPass-Assistant",
+      "category": "ExamPass-Assistant",
+      "frontmatter_name": "ExamPass-Assistant",
+      "description": "将课程资料（PPT/Word/PDF）按章节生成知识清单和交互式章节测试，帮助高效期末复习。",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "analyzing-cyber-kill-chain",
+      "category": "analyzing-cyber-kill-chain",
+      "frontmatter_name": "analyzing-cyber-kill-chain",
+      "description": "Analyzes intrusion activity against the Lockheed Martin C...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "animal-island-ui",
+      "category": "animal-island-ui",
+      "frontmatter_name": "animal-island-ui",
+      "description": "Build and edit React or TypeScript UIs with the `animal-i...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "avoid-ai-writing",
+      "category": "avoid-ai-writing",
+      "frontmatter_name": "avoid-ai-writing",
+      "description": "Audit and rewrite content to remove AI writing patterns (...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "cron-delivery-troubleshooting",
+      "category": "devops",
+      "frontmatter_name": "cron-delivery-troubleshooting",
+      "description": "解决 cron 任务交付失败（\"no delivery target resolved for deliver=o...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "hermes-wechat-session-fix",
+      "category": "devops",
+      "frontmatter_name": "hermes-wechat-session-fix",
+      "description": "修复 Hermes Agent 重启后微信（Weixin/ilink）长轮询 session 过期导致需要等待 1...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "webdav-sync-setup",
+      "category": "devops",
+      "frontmatter_name": "webdav-sync-setup",
+      "description": "在 Linux 服务器上配置 WebDAV（坚果云等）挂载及双向同步管理脚本",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "drawio-skill",
+      "category": "drawio-skill",
+      "frontmatter_name": "drawio-skill",
+      "description": "Create and edit draw.io diagrams through the configured d...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "caldav-ops-radicale",
+      "category": "education",
+      "frontmatter_name": "caldav-ops-radicale",
+      "description": "操作 Radicale CalDAV 的实用 skill，用于写入、查询、删除考研日历事件与待办。",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "kaoyan-11408",
+      "category": "education",
+      "frontmatter_name": "kaoyan-11408",
+      "description": "考研 11408/22408 备考辅导 skill，面向中国研究生入学考试 408 计算机专业基础综合与数学科目，...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "study-tracker-408",
+      "category": "education",
+      "frontmatter_name": "study-tracker-408",
+      "description": "408考研学习监督与进度追踪 skill。追踪用户的数学一/数学二、408专业课与政治进度，生成可视化进度页面，提...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "executing-plans",
+      "category": "executing-plans",
+      "frontmatter_name": "executing-plans",
+      "description": "Use when you have a written implementation plan to execut...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "frontend-design",
+      "category": "frontend-design",
+      "frontmatter_name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces ...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "hindsight-local",
+      "category": "hindsight-local",
+      "frontmatter_name": "hindsight-local",
+      "description": "Store user preferences, learnings from tasks, and procedu...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "pdf",
+      "category": "pdf",
+      "frontmatter_name": "pdf",
+      "description": "Use when tasks involve reading, creating, or reviewing PD...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "playwright",
+      "category": "playwright",
+      "frontmatter_name": "playwright",
+      "description": "Use when the task requires automating a real browser from...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "storage-analyzer",
+      "category": "storage-analyzer",
+      "frontmatter_name": "storage-analyzer",
+      "description": "macOS / Windows 只读存储分析助手（自动识别系统）。扫描整机磁盘占用，找出 占空间大户，把每一项分成...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    }
+  ],
+  "category_descriptions": {}
+}
